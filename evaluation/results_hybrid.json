@@ -1,0 +1,545 @@
+{
+  "mode": "hybrid",
+  "summary": {
+    "count": 15,
+    "judge_provider": "Groq (rotating 3 keys x 3 models)",
+    "hit_rate_at_6": 1.0,
+    "mrr": 0.8611,
+    "context_precision": 0.45,
+    "context_recall": 0.6909,
+    "faithfulness": 0.9445,
+    "answer_relevancy": 0.8043,
+    "p50_total_latency_s": 9.112,
+    "p95_total_latency_s": 12.1111,
+    "p50_ttft_s": 8.1537,
+    "p95_ttft_s": 11.5901,
+    "avg_retrieval_ms": 817.63
+  },
+  "results": [
+    {
+      "index": 1,
+      "synthesizer_name": "single_hop_specifc_query_synthesizer",
+      "user_input": "Raga Bhairavi morning raga characteristics, vadi, samvadi, allowed and forbidden swaras, and pakad phrases",
+      "reference": "Raga Bhairavi is performed during Morning (6–8 AM) and evokes Karuna (Compassion). Allowed Swaras: Sa, re, ga, Ma, Pa, dha, ni. Vadi (dominant note): Ma. Samvadi (sub-dominant note): Sa. Forbidden (Varjya) Swaras: Re, Ga, Ma', Dha, Ni. Characteristic Pakad phrases: Sa -> ni -> dha -> Pa; ga -> re -> Sa.",
+      "response": "**Raga Bhairavi (Morning Raga)**  \n\n- **Time:** Morning (6 – 8 AM)  \n- **Rasa:** Karuna (Compassion)  \n\n- **Vadi (principal note):** Ma  \n- **Samvadi (second‑most important note):** Sa  \n\n- **Allowed Swaras:** Sa, re, ga, Ma, Pa, dha, ni  \n\n- **Forbidden (Varjya) Swaras:** Re, Ga, Ma', Dha, Ni  \n\n- **Pakad (signature) phrases:**  \n  1. Sa → ni → dha → Pa  \n  2. ga → re → Sa  \n\nThese are the characteristics of Raga Bhairavi as given in the report.",
+      "retrieved_contexts": [
+        "Raga Nat_Bhairav: Allowed Swaras=Sa, Re, Ga, Ma, Pa, dha, Ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=re, ga, Ma', Dha, ni; Pakad phrases=Ga -> Ma -> Pa -> dha; dha -> Pa -> Ma -> Ga -> Re -> Sa; Time=Morning (7–9 AM); Rasa=Veera (Courage).",
+        "Raga Ahir_Bhairav: Allowed Swaras=Sa, re, Ga, Ma, Pa, Dha, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=Re, ga, Ma', dha, Ni; Pakad phrases=re -> Ga -> Ma -> Pa; Dha -> ni -> Dha -> Pa -> Ma; Time=Morning (6–8 AM); Rasa=Karuna (Compassion).",
+        "Raga Bhairav: Allowed Swaras=Sa, re, Ga, Ma, Pa, dha, Ni; Vadi=dha; Samvadi=re; Forbidden (Varjya) Swaras=Re, ga, Ma', Dha, ni; Pakad phrases=Ga -> Ma -> dha; dha -> Pa -> Ma -> Ga -> re -> Sa; Time=Dawn (5–7 AM); Rasa=Shanta (Peace).",
+        "Raga Bhairavi: Allowed Swaras=Sa, re, ga, Ma, Pa, dha, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=Re, Ga, Ma', Dha, Ni; Pakad phrases=Sa -> ni -> dha -> Pa; ga -> re -> Sa; Time=Morning (6–8 AM); Rasa=Karuna (Compassion).",
+        "Raga Bilawal: Allowed Swaras=Sa, Re, Ga, Ma, Pa, Dha, Ni; Vadi=Ga; Samvadi=Dha; Forbidden (Varjya) Swaras=re, ga, Ma', dha, ni; Pakad phrases=Pa -> Dha -> Ni -> Sa; Ga -> Ma -> Ga -> Re -> Sa; Time=Morning (7–10 AM); Rasa=Happiness.",
+        "Raga Bairagi: Allowed Swaras=Sa, re, Ma, Pa, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=Re, ga, Ga, Ma', dha, Dha, Ni; Pakad phrases=Sa -> re -> Ma -> Pa; Ma -> Pa -> ni -> Pa; Time=Morning (6–8 AM); Rasa=Shanta (Peace)."
+      ],
+      "retrieval": {
+        "hit_at_6": 1.0,
+        "mrr": 1.0
+      },
+      "metrics": {
+        "mode": "hybrid",
+        "retrieval_ms": 6911.29,
+        "ttft_ms": 619.81,
+        "total_llm_ms": 798.94,
+        "total_ms": 7721.29,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "num_chunks": 6
+      },
+      "ragas": {
+        "context_precision": 0.25,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8449
+      }
+    },
+    {
+      "index": 2,
+      "synthesizer_name": "single_hop_specifc_query_synthesizer",
+      "user_input": "Could you explan how the concept of Compasion is manifested in the ragas that are assocaited with this emotion, includng their designated time of day, dominant (vadi) and sub-dominant (samvadi) notes, the allowed and forbidden swaras, and the characteristic pakad phrases that illustrate the feeling?",
+      "reference": "Raga Lalit is performed during Dawn (4–6 AM) and evokes Karuna (Compassion). Its allowed swaras are Sa, re, Ma, Ma', dha, Ni; the vadi (dominant note) is Ma and the samvadi (sub-dominant) is re. Forbidden (varjya) swaras are Re, ga, Ga, Pa, Dha, ni. Characteristic pakad phrases include Sa -> re -> Ma -> Ma' and dha -> Ni -> dha -> Ma. Raga Ahir_Bhairav is performed during Morning (6–8 AM) and also evokes Karuna (Compassion). Its allowed swaras are Sa, re, Ga, Ma, Pa, Dha, ni; the vadi is Ma and the samvadi is Sa. Forbidden swaras are Re, ga, Ma', dha, Ni. Its characteristic pakad phrases are re -> Ga -> Ma -> Pa and Dha -> ni -> Dha -> Pa -> Ma.",
+      "response": "**Compassion (Rasa = Karuna) in the listed ragas**\n\n| Raga | Time of day (as given) | Vadi (dominant) | Samvadi (sub‑dominant) | Allowed Swaras (exact list) | Forbidden Swaras (exact list) | Pakad phrases (exact) |\n|------|------------------------|----------------|-----------------------|-----------------------------|-------------------------------|-----------------------|\n| **Bibhas** | Dawn (4–6 AM) | dha | Ga | Sa, re, Ga, Pa, dha | Re, ga, Ma, Ma', Dha, ni, Ni | re → Ga → Pa → dha;  dha → Pa → Ga → re → Sa |\n| **Todi** | Morning (8–11 AM) | dha | ga | Sa, re, ga, Ma', Pa, dha | Re, Ga, Ma, Dha, Ni | dha → Pa → Ma' → Ma;  ga → re → Sa |\n| **Jaunpuri** | Morning (7–10 AM) | dha | ga | Sa, Re, ga, Ma, Pa, dha, ni | re, Ga, Ma', Dha, Ni | Pa → dha → ni → Pa;  Ma → ga → Re → Sa |\n\n### How the elements convey the mood of Compassion\n\n1. **Designated time of day** –  \n   *All three ragas are assigned to early‑day periods (dawn or morning).* In the classical aesthetic, the quiet, cool atmosphere of these hours naturally supports a reflective, tender feeling, which aligns with the **Karuna** (Compassion) rasa.\n\n2. **Dominant (Vadi) and sub‑dominant (Samvadi) notes** –  \n   - In **Bibhas**, the vadi is **dha** and the samvadi is **Ga**. The emphasis on the lower **dha** (a deep, resonant note) paired with the middle **Ga** creates a gentle pull between depth and warmth, evoking empathy.  \n   - In **Todi** and **Jaunpuri**, both share **dha** as vadi and **ga** as samvadi. The pairing of the low **dha** with the soft **ga** produces a soothing, consoling contour that reinforces a compassionate atmosphere.\n\n3. **Allowed vs. Forbidden swaras** –  \n   - **Bibhas** permits only a limited set (Sa, re, Ga, Pa, dha) while forbidding many others (including the higher **ni** and **Ni**). This restraint prevents bright, exuberant colors, keeping the melodic palette subdued and plaintive.  \n   - **Todi** allows the minor‑second **re**, the flat **ga**, the sharp **Ma'**, and the low **dha**, while excluding the natural **Re**, **Ga**, **Ma**, **Dha**, and **Ni**. The presence of flattened notes (re, ga, Ma') gives the raga a mournful, introspective hue.  \n   - **Jaunpuri** includes both natural and flat notes (Sa, Re, ga, Ma, Pa, dha, ni) but excludes the sharp **Ma'**, **D",
+      "retrieved_contexts": [
+        "Raga Bibhas: Allowed Swaras=Sa, re, Ga, Pa, dha; Vadi=dha; Samvadi=Ga; Forbidden (Varjya) Swaras=Re, ga, Ma, Ma', Dha, ni, Ni; Pakad phrases=re -> Ga -> Pa -> dha; dha -> Pa -> Ga -> re -> Sa; Time=Dawn (4–6 AM); Rasa=Karuna (Compassion).",
+        "Raga Des: Allowed Swaras=Sa, Re, Ma, Pa, Dha, ni, Ni; Vadi=Re; Samvadi=Pa; Forbidden (Varjya) Swaras=re, ga, Ga, Ma', dha; Pakad phrases=Re -> Ma -> Pa -> Dha -> ni -> Pa; Ma -> Ga -> Re -> Sa; Time=Night (9 PM–12 AM); Rasa=Romance.",
+        "Raga Shree: Allowed Swaras=Sa, re, Ma, Ma', Pa, Ni; Vadi=re; Samvadi=Ma; Forbidden (Varjya) Swaras=Re, ga, Ga, dha, Dha, ni; Pakad phrases=re -> Ma -> Ma' -> Ma; Pa -> Ni -> Pa -> Ma; Time=Sunset (5–7 PM); Rasa=Bhakti (Devotion).",
+        "Raga Todi: Allowed Swaras=Sa, re, ga, Ma', Pa, dha; Vadi=dha; Samvadi=ga; Forbidden (Varjya) Swaras=Re, Ga, Ma, Dha, Ni; Pakad phrases=dha -> Pa -> Ma' -> Ma; ga -> re -> Sa; Time=Morning (8–11 AM); Rasa=Karuna (Compassion).",
+        "Raga Jaunpuri: Allowed Swaras=Sa, Re, ga, Ma, Pa, dha, ni; Vadi=dha; Samvadi=ga; Forbidden (Varjya) Swaras=re, Ga, Ma', Dha, Ni; Pakad phrases=Pa -> dha -> ni -> Pa; Ma -> ga -> Re -> Sa; Time=Morning (7–10 AM); Rasa=Karuna (Compassion).",
+        "Raga Bilawal: Allowed Swaras=Sa, Re, Ga, Ma, Pa, Dha, Ni; Vadi=Ga; Samvadi=Dha; Forbidden (Varjya) Swaras=re, ga, Ma', dha, ni; Pakad phrases=Pa -> Dha -> Ni -> Sa; Ga -> Ma -> Ga -> Re -> Sa; Time=Morning (7–10 AM); Rasa=Happiness."
+      ],
+      "retrieval": {
+        "hit_at_6": 1.0,
+        "mrr": 1.0
+      },
+      "metrics": {
+        "mode": "hybrid",
+        "retrieval_ms": 565.88,
+        "ttft_ms": 929.86,
+        "total_llm_ms": 1836.11,
+        "total_ms": 2410.33,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "num_chunks": 6
+      },
+      "ragas": {
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": null,
+        "answer_relevancy": 0.6814
+      }
+    },
+    {
+      "index": 3,
+      "synthesizer_name": "single_hop_specifc_query_synthesizer",
+      "user_input": "As a Hindustani classical vocalist who studies the note structures, vadi and samvadi, forbidden notes, and emotional expressions of ragas, could you provide a comprehensive description of Raga Sohini, including its designated time of performance, the emotion it evokes, the allowed and forbidden swaras, its vadi and samvadi notes, and the characteristic pakad phrases?",
+      "reference": "Raga Sohini is performed during Dawn (3–6 AM) and evokes Separation. The allowed swaras are Sa, re, Ga, Ma', Dha, and Ni. Its vadi (dominant note) is Ga, and its samvadi (sub-dominant note) is Dha. The forbidden (varjya) swaras are Re, ga, Ma, Pa, dha, and ni. The characteristic pakad phrases are: Ni -> Dha -> Ma' -> Ga -> re -> Sa; and Ga -> Ma' -> Dha -> Ni.",
+      "response": "**Raga Sohini – Full Description (based on the provided report)**  \n\n- **Designated time of performance:** Dawn (3 – 6 AM)【Raga Sohini: Time=Dawn (3–6 AM)】  \n- **Emotional expression (Rasa):** Separation【Raga Sohini: Rasa=Separation】  \n\n- **Allowed (permitted) swaras:**  \n  - Sa, re, Ga, Ma', Dha, Ni【Raga Sohini: Allowed Swaras=Sa, re, Ga, Ma', Dha, Ni】  \n\n- **Forbidden (Varjya) swaras:**  \n  - Re, ga, Ma, Pa, dha, ni【Raga Sohini: Forbidden (Varjya) Swaras=Re, ga, Ma, Pa, dha, ni】  \n\n- **Vadi (principal) note:** Ga【Raga Sohini: Vadi=Ga】  \n- **Samvadi (secondary) note:** Dha【Raga Sohini: Samvadi=Dha】  \n\n- **Characteristic pakad (signature) phrases:**  \n  1. Ni → Dha → Ma' → Ga → re → Sa【Raga Sohini: Pakad phrases=Ni -> Dha -> Ma' -> Ga -> re -> Sa】  \n  2. Ga → Ma' → Dha → Ni【Raga Sohini: Pakad phrases=Ga -> Ma' -> Dha -> Ni】  \n\nThese elements together define the melodic framework, time of rendering, emotional mood, and key motifs for Raga Sohini.",
+      "retrieved_contexts": [
+        "Raga Sohini: Allowed Swaras=Sa, re, Ga, Ma', Dha, Ni; Vadi=Ga; Samvadi=Dha; Forbidden (Varjya) Swaras=Re, ga, Ma, Pa, dha, ni; Pakad phrases=Ni -> Dha -> Ma' -> Ga -> re -> Sa; Ga -> Ma' -> Dha -> Ni; Time=Dawn (3–6 AM); Rasa=Separation.",
+        "Raga Kafi: Allowed Swaras=Sa, Re, ga, Ma, Pa, Dha, ni; Vadi=Ma; Samvadi=Re; Forbidden (Varjya) Swaras=re, Ga, Ma', dha, Ni; Pakad phrases=Ma -> ga -> Re -> Sa; Dha -> ni -> Dha -> Pa; Time=Night (9–12 PM); Rasa=Shringar (Love).",
+        "Raga Jaunpuri: Allowed Swaras=Sa, Re, ga, Ma, Pa, dha, ni; Vadi=dha; Samvadi=ga; Forbidden (Varjya) Swaras=re, Ga, Ma', Dha, Ni; Pakad phrases=Pa -> dha -> ni -> Pa; Ma -> ga -> Re -> Sa; Time=Morning (7–10 AM); Rasa=Karuna (Compassion).",
+        "Raga Todi: Allowed Swaras=Sa, re, ga, Ma', Pa, dha; Vadi=dha; Samvadi=ga; Forbidden (Varjya) Swaras=Re, Ga, Ma, Dha, Ni; Pakad phrases=dha -> Pa -> Ma' -> Ma; ga -> re -> Sa; Time=Morning (8–11 AM); Rasa=Karuna (Compassion).",
+        "Raga Des: Allowed Swaras=Sa, Re, Ma, Pa, Dha, ni, Ni; Vadi=Re; Samvadi=Pa; Forbidden (Varjya) Swaras=re, ga, Ga, Ma', dha; Pakad phrases=Re -> Ma -> Pa -> Dha -> ni -> Pa; Ma -> Ga -> Re -> Sa; Time=Night (9 PM–12 AM); Rasa=Romance.",
+        "Raga Hansadhwani: Allowed Swaras=Sa, Re, Ga, Pa, Ni; Vadi=Pa; Samvadi=Ga; Forbidden (Varjya) Swaras=re, ga, Ma, Ma', dha, Dha, ni; Pakad phrases=Ga -> Pa -> Ni -> Pa; Re -> Ga -> Pa; Time=Evening (6–9 PM); Rasa=Energy (Virility)."
+      ],
+      "retrieval": {
+        "hit_at_6": 1.0,
+        "mrr": 1.0
+      },
+      "metrics": {
+        "mode": "hybrid",
+        "retrieval_ms": 488.8,
+        "ttft_ms": 485.01,
+        "total_llm_ms": 883.78,
+        "total_ms": 1380.88,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "num_chunks": 6
+      },
+      "ragas": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 0.8889,
+        "answer_relevancy": 0.8508
+      }
+    },
+    {
+      "index": 4,
+      "synthesizer_name": "single_hop_specifc_query_synthesizer",
+      "user_input": "Can you explan how the emotive quality of Shringar is expressed in the evning ragas, specifically Yaman and Bageshri, and what are their vadi, samvadi and charactristic pakad phrases?",
+      "reference": "Raga Yaman is performed during the Evening (6–9 PM) and evokes Shringar (Love). Its allowed Swaras are Sa, Re, Ga, Ma', Pa, Dha, Ni. The Vadi (dominant note) is Ga and the Samvadi (sub-dominant note) is Ni. Its characteristic Pakad phrases are: Ni -> Re -> Ga; Ga -> Ma' -> Pa; Pa -> Ma' -> Ga -> Re -> Sa. Raga Bageshri is performed during the Night (9 PM–12 AM) and also evokes Shringar (Love). Its allowed Swaras are Sa, Re, ga, Ma, Pa, Dha, ni. The Vadi is ga and the Samvadi is ni. Its characteristic Pakad phrases are: ni -> Dha -> Ma -> ga; Ma -> ga -> Re -> Sa.",
+      "response": "**How the rasa *Shringar* (love) is conveyed**\n\n- Both **Raga Yaman** and **Raga Bageshri** are labelled with the rasa **Shringar** in the report, indicating that their melodic material is intended to evoke the feeling of love and romantic devotion.  \n- The emotive quality is reinforced by the **time of performance**: Yaman is an **Evening** raga (6 – 9 PM) and Bageshri is a **Night** raga (9 PM – 12 AM). The twilight‑to‑late‑night ambience traditionally supports the intimate, tender mood of Shringar.  \n- Each raga’s **vadi (principal) and samvadi (second‑most important) swaras** focus on notes that are naturally resonant and expressive in the given scale, giving the performer a strong tonal centre for elaboration of the love‑filled phrases.  \n- The **pakad (signature) phrases** contain characteristic movements that highlight the raga’s key notes and create melodic contours associated with yearning, devotion, and gentle attraction—core aspects of Shringar.\n\n---\n\n### Raga Yaman (Evening)\n\n| Element | Detail (as given in the report) |\n|---------|---------------------------------|\n| **Time** | Evening (6 – 9 PM) |\n| **Rasa** | Shringar (Love) |\n| **Vadi** | **Ga** |\n| **Samvadi** | **Ni** |\n| **Pakad phrases** | 1. **Ni → Re → Ga**  <br>2. **Ga → Ma' → Pa**  <br>3. **Pa → Ma' → Ga → Re → Sa** |\n\nThese phrases move from the upper **Ni** down to **Ga**, then ascend through the sharp **Ma'** to **Pa**, and finally descend a full stepwise line back to **Sa**, giving a sweeping, lyrical quality that underlines the romantic mood.\n\n---\n\n### Raga Bageshri (Night)\n\n| Element | Detail (as given in the report) |\n|---------|---------------------------------|\n| **Time** | Night (9 PM – 12 AM) |\n| **Rasa** | Shringar (Love) |\n| **Vadi** | **ga** |\n| **Samvadi** | **ni** |\n| **Pakad phrases** | 1. **ni → Dha → Ma → ga**  <br>2. **Ma → ga → Re → Sa** |\n\nThe first phrase descends from the lower **ni** to **Dha**, then steps to",
+      "retrieved_contexts": [
+        "Raga Yaman: Allowed Swaras=Sa, Re, Ga, Ma', Pa, Dha, Ni; Vadi=Ga; Samvadi=Ni; Forbidden (Varjya) Swaras=re, ga, Ma, dha, ni; Pakad phrases=Ni -> Re -> Ga; Ga -> Ma' -> Pa; Pa -> Ma' -> Ga -> Re -> Sa; Time=Evening (6–9 PM); Rasa=Shringar (Love).",
+        "Raga Bageshri: Allowed Swaras=Sa, Re, ga, Ma, Pa, Dha, ni; Vadi=ga; Samvadi=ni; Forbidden (Varjya) Swaras=re, Ga, Ma', dha, Ni; Pakad phrases=ni -> Dha -> Ma -> ga; Ma -> ga -> Re -> Sa; Time=Night (9 PM–12 AM); Rasa=Shringar (Love).",
+        "Raga Bihag: Allowed Swaras=Sa, Ga, Ma, Ma', Pa, Dha, Ni; Vadi=Pa; Samvadi=Ga; Forbidden (Varjya) Swaras=re, Re, ga, dha, ni; Pakad phrases=Ga -> Ma' -> Pa -> Dha; Pa -> Ma' -> Ma -> Ga; Time=Night (9 PM–12 AM); Rasa=Shringar (Love).",
+        "Raga Kafi: Allowed Swaras=Sa, Re, ga, Ma, Pa, Dha, ni; Vadi=Ma; Samvadi=Re; Forbidden (Varjya) Swaras=re, Ga, Ma', dha, Ni; Pakad phrases=Ma -> ga -> Re -> Sa; Dha -> ni -> Dha -> Pa; Time=Night (9–12 PM); Rasa=Shringar (Love).",
+        "Raga Bhimpalasi: Allowed Swaras=Sa, Re, ga, Ma, Pa, Dha, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=re, Ga, Ma', dha, Ni; Pakad phrases=Ma -> Pa -> Dha -> ni -> Dha; ga -> Re -> Sa; Time=Afternoon (3–5 PM); Rasa=Shringar (Love).",
+        "Raga Khamaj: Allowed Swaras=Sa, Re, Ga, Ma, Pa, Dha, ni; Vadi=Ma; Samvadi=Re; Forbidden (Varjya) Swaras=re, ga, Ma', dha, Ni; Pakad phrases=Ma -> Pa -> Dha -> ni -> Pa; Ga -> Ma -> Ga -> Re -> Sa; Time=Night (8–11 PM); Rasa=Shringar (Love)."
+      ],
+      "retrieval": {
+        "hit_at_6": 1.0,
+        "mrr": 1.0
+      },
+      "metrics": {
+        "mode": "hybrid",
+        "retrieval_ms": 322.81,
+        "ttft_ms": 968.85,
+        "total_llm_ms": 1696.31,
+        "total_ms": 2028.5,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "num_chunks": 6
+      },
+      "ragas": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": null,
+        "answer_relevancy": 0.8399
+      }
+    },
+    {
+      "index": 5,
+      "synthesizer_name": "single_hop_specifc_query_synthesizer",
+      "user_input": "Arjun can you tell me which ragas are played at Night and what they sound like like which notes they use, which note is the main one, which is the second important and what are the typical phrases they use because I need it for my AI analysis and I want a long detailed answer",
+      "reference": "The context lists two ragas that are performed during Night. Raga Kafi is performed during Night (9–12 PM) and evokes Shringar (Love). Its allowed swaras are Sa, Re, ga, Ma, Pa, Dha, ni. The dominant (vadi) note is Ma and the sub‑dominant (samvadi) note is Re. Forbidden (varjya) swaras are re, Ga, Ma', dha, Ni. Its characteristic pakad phrases are Ma -> ga -> Re -> Sa; Dha -> ni -> Dha -> Pa. Raga Khamaj is performed during Night (8–11 PM) and also evokes Shringar (Love). Its allowed swaras are Sa, Re, Ga, Ma, Pa, Dha, ni. The vadi note is Ma and the samvadi note is Re. Forbidden swaras are re, ga, Ma', dha, Ni. Its characteristic pakad phrases are Ma -> Pa -> Dha -> ni -> Pa; Ga -> Ma -> Ga -> Re -> Sa.",
+      "response": "Below is a complete list of the ragas in the supplied report that are **assigned to the Night time‑slot** (the “Time” field in each entry). For each of those ragas I have extracted every piece of information that the report gives – the allowed notes (swaras), the principal note (Vadi), the second‑most important note (Samvadi), the forbidden (Varjya) notes, and the characteristic melodic fragments (Pakad phrases). I have kept the wording, spelling, and punctuation exactly as they appear in the report so you can copy‑paste the data directly into your AI‑analysis pipeline.\n\n---\n\n## 1. Raga **Chandrakauns**  \n- **Time:** Night (10 PM–1 AM)  \n- **Rasa:** Shanta (Peace)  \n\n### Swaras (notes) used  \n- **Allowed Swaras:** Sa, ga, Ma, dha, Ni  \n- **Forbidden (Varjya) Swaras:** re, Re, Ga, Ma', Pa, Dha, ni  \n\n### Important notes  \n- **Vadi (main note):** Ma  \n- **Samvadi (second‑important note):** Sa  \n\n### Typical Pakad (signature phrases)  \n1. **Sa → ga → Ma → dha**  \n2. **Ma → dha → Ni → dha**  \n\nThese two short melodic patterns are the “catch‑phrases” that define the raga’s identity in performance.\n\n---\n\n## 2. Raga **Des**  \n- **Time:** Night (9 PM–12 AM)  \n- **Rasa:** Romance  \n\n### Swaras (notes) used  \n- **Allowed Swaras:** Sa, Re, Ma, Pa, Dha, ni, Ni  \n- **Forbidden (Varjya) Swaras:** re, ga, Ga, Ma', dha  \n\n### Important notes  \n- **Vadi (main note):** Re  \n- **Samvadi (second‑important note):** Pa  \n\n### Typical Pakad (signature phrases)  \n1. **Re → Ma → Pa → Dha → ni → Pa**  \n2. **Ma → Ga → Re → Sa**  \n\nThese two phrases capture the melodic contour that gives Des its romantic character.\n\n---\n\n## 3. Raga **Kafi**  \n- **Time:** Night (9–12 PM)  \n- **Rasa:** Shringar (Love)  \n\n### Swaras (notes) used  \n- **Allowed Swaras:** Sa, Re, ga, Ma, Pa, Dha, ni  \n- **Forbidden (Varjya) Swaras:** re, Ga, Ma', dha, Ni  \n\n### Important notes  \n- **Vadi (main note):** Ma  \n- **Samvadi (second‑important note):** Re  \n\n### Typical Pakad (signature phrases)  \n1. **Ma → ga → Re → Sa**  \n2. **Dha → ni → Dha → Pa**  \n\nThese two motifs are the core melodic cells that a performer will repeat and develop.\n\n---\n\n## 4. Raga **Bihag**  \n- **Time:** Night (9 PM–12 AM)  \n- **Rasa:** Shringar (Love)  \n\n### Swaras (notes) used  \n- **Allowed Swaras:** Sa, Ga, Ma, Ma', Pa, Dha, Ni  \n- **Forbidden (Varjya) Swaras:** re, Re, ga, dha, ni  \n\n### Important notes  \n- **Vadi (main note):** Pa  \n- **Samvadi (second‑important note):** Ga  \n\n### Typical Pakad (signature phrases)  \n1. **Ga → Ma' → Pa → Dha**  \n2. **Pa → Ma' → Ma → Ga**  \n\nThese two phrases are the hallmark melodic outlines that give Bihag its distinctive “love‑filled” flavor.\n\n---\n\n### Summary",
+      "retrieved_contexts": [
+        "Raga Chandrakauns: Allowed Swaras=Sa, ga, Ma, dha, Ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=re, Re, Ga, Ma', Pa, Dha, ni; Pakad phrases=Sa -> ga -> Ma -> dha; Ma -> dha -> Ni -> dha; Time=Night (10 PM–1 AM); Rasa=Shanta (Peace).",
+        "Raga Des: Allowed Swaras=Sa, Re, Ma, Pa, Dha, ni, Ni; Vadi=Re; Samvadi=Pa; Forbidden (Varjya) Swaras=re, ga, Ga, Ma', dha; Pakad phrases=Re -> Ma -> Pa -> Dha -> ni -> Pa; Ma -> Ga -> Re -> Sa; Time=Night (9 PM–12 AM); Rasa=Romance.",
+        "Raga Malkauns: Allowed Swaras=Sa, ga, Ma, dha, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=re, Re, Ga, Ma', Pa, Dha, Ni; Pakad phrases=Sa -> ga -> Ma -> ga -> Sa; dha -> ni -> dha -> Ma; Time=Midnight (12–2 AM); Rasa=Veera (Courage).",
+        "Raga Kafi: Allowed Swaras=Sa, Re, ga, Ma, Pa, Dha, ni; Vadi=Ma; Samvadi=Re; Forbidden (Varjya) Swaras=re, Ga, Ma', dha, Ni; Pakad phrases=Ma -> ga -> Re -> Sa; Dha -> ni -> Dha -> Pa; Time=Night (9–12 PM); Rasa=Shringar (Love).",
+        "Raga Puriya: Allowed Swaras=Sa, re, Ga, Ma', Pa, Ni; Vadi=Ga; Samvadi=Sa; Forbidden (Varjya) Swaras=Re, ga, Ma, dha, Dha, ni; Pakad phrases=Ga -> Ma' -> Pa -> Ni; Ni -> Pa -> Ma' -> Ga -> re; Time=Sunset (5–7 PM); Rasa=Gambhir (Gravity).",
+        "Raga Bihag: Allowed Swaras=Sa, Ga, Ma, Ma', Pa, Dha, Ni; Vadi=Pa; Samvadi=Ga; Forbidden (Varjya) Swaras=re, Re, ga, dha, ni; Pakad phrases=Ga -> Ma' -> Pa -> Dha; Pa -> Ma' -> Ma -> Ga; Time=Night (9 PM–12 AM); Rasa=Shringar (Love)."
+      ],
+      "retrieval": {
+        "hit_at_6": 1.0,
+        "mrr": 0.25
+      },
+      "metrics": {
+        "mode": "hybrid",
+        "retrieval_ms": 368.43,
+        "ttft_ms": 746.44,
+        "total_llm_ms": 1708.11,
+        "total_ms": 2085.03,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "num_chunks": 6
+      },
+      "ragas": {
+        "context_precision": 0.0,
+        "context_recall": 0.4545,
+        "faithfulness": null,
+        "answer_relevancy": null
+      }
+    },
+    {
+      "index": 6,
+      "synthesizer_name": "multi_hop_abstract_query_synthesizer",
+      "user_input": "Whats the vadi note of the monsoon eve raga and how its time diffrs from the midnight raga?",
+      "reference": "The raga associated with monsoon evenings is Raga Miyan_Malhar. Its vadi (dominant) note is Ma. Miyan_Malhar is performed during the Rainy Season on monsoon evenings, while Raga Malkauns is performed at midnight (12–2 AM). Thus, the performance time of Miyan_Malhar (evening during the monsoon) differs from the midnight time slot of Malkauns.",
+      "response": "- **Vadi note of the monsoon‑evening raga:** The raga that is specified for “Rainy Season (Monsoon evenings)” is **Raga Miyan Malhar**, whose Vadi is **Ma** (as listed: “Vadi=Ma”).\n\n- **How its time differs from a midnight raga:**  \n  * Raga Miyan Malhar is performed during the **rainy‑season evenings** (“Time=Rainy Season (Monsoon evenings)”).  \n  * Midnight ragas such as Raga Malkauns, Raga Bahar, Raga Darbari, and Raga Shivaranjani are assigned the time **midnight** (e.g., “Time=Midnight (12–2 AM)” for Malkauns, “Time=Midnight (11 PM–2 AM)” for Darbari).  \n\nThus, the monsoon‑evening raga’s performance window is linked to the **seasonal evening** of the monsoon, whereas midnight ragas are tied to a **specific hour range around midnight (approximately 12 AM–2 AM, or 11 PM–2 AM)**. The former is seasonal, the latter is hourly.",
+      "retrieved_contexts": [
+        "Raga Malkauns: Allowed Swaras=Sa, ga, Ma, dha, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=re, Re, Ga, Ma', Pa, Dha, Ni; Pakad phrases=Sa -> ga -> Ma -> ga -> Sa; dha -> ni -> dha -> Ma; Time=Midnight (12–2 AM); Rasa=Veera (Courage).",
+        "Raga Bahar: Allowed Swaras=Sa, Re, Ma, Pa, Dha, ni, Ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=re, ga, Ga, Ma', dha; Pakad phrases=Ma -> ni -> Dha -> Pa; Ma -> Pa -> Dha -> ni -> Ni -> Sa; Time=Midnight (12–2 AM); Rasa=Joy.",
+        "Raga Darbari: Allowed Swaras=Sa, Re, ga, Ma, Pa, dha, ni; Vadi=ga; Samvadi=Sa; Forbidden (Varjya) Swaras=re, Ga, Ma', Dha, Ni; Pakad phrases=Sa -> Re -> ga -> Re -> Sa; ga -> Ma -> Pa -> dha -> Pa; Time=Midnight (11 PM–2 AM); Rasa=Gambhir (Gravity).",
+        "Raga Shivaranjani: Allowed Swaras=Sa, Re, ga, Pa, Dha; Vadi=Pa; Samvadi=Sa; Forbidden (Varjya) Swaras=re, Ga, Ma, Ma', dha, ni, Ni; Pakad phrases=Sa -> Re -> ga -> Re -> Sa; Pa -> Dha -> Pa -> ga; Time=Midnight (12–2 AM); Rasa=Sorrow.",
+        "Raga Miyan_Malhar: Allowed Swaras=Sa, Re, Ma, Pa, ni, Ni; Vadi=Ma; Samvadi=Re; Forbidden (Varjya) Swaras=re, ga, Ga, Ma', dha, Dha; Pakad phrases=Ma -> Pa -> ni -> Ni -> ni; Re -> Ma -> Pa; Time=Rainy Season (Monsoon evenings); Rasa=Karuna (Compassion).",
+        "Raga Bageshri: Allowed Swaras=Sa, Re, ga, Ma, Pa, Dha, ni; Vadi=ga; Samvadi=ni; Forbidden (Varjya) Swaras=re, Ga, Ma', dha, Ni; Pakad phrases=ni -> Dha -> Ma -> ga; Ma -> ga -> Re -> Sa; Time=Night (9 PM–12 AM); Rasa=Shringar (Love)."
+      ],
+      "retrieval": {
+        "hit_at_6": 1.0,
+        "mrr": 1.0
+      },
+      "metrics": {
+        "mode": "hybrid",
+        "retrieval_ms": 341.12,
+        "ttft_ms": 902.58,
+        "total_llm_ms": 1244.98,
+        "total_ms": 1594.15,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "num_chunks": 6
+      },
+      "ragas": {
+        "context_precision": null,
+        "context_recall": null,
+        "faithfulness": null,
+        "answer_relevancy": null
+      }
+    },
+    {
+      "index": 7,
+      "synthesizer_name": "multi_hop_abstract_query_synthesizer",
+      "user_input": "Whitch ragas are perfromed in the afternon, eveneing and mornng, and what are their vadi/samvadi notes and perfomance times?",
+      "reference": "The context provides the following ragas and their performance times along with Vadi (dominant) and Samvadi (sub‑dominant) notes:\n\n**Afternoon performances (1–4 PM)**\n- **Raga Shuddh_Sarang** – Vadi: Re, Samvadi: Ma (performed 1–3 PM).\n- **Raga Brindavani_Sarang** – Vadi: Re, Samvadi: Ma (performed 12–2 PM).\n- **Raga Multani** – Vadi: Ma, Samvadi: Sa (performed 1–4 PM).\n\n**Evening / Night performances**\n- **Raga Hamsadhwani** – Vadi: Pa, Samvadi: Ga (performed 6–9 PM, evening).\n- **Raga Maru_Bihag** – Vadi: Pa, Samvadi: Ga (performed 9–11 PM, night).\n- **Raga Bihag** – Vadi: Pa, Samvadi: Ga (performed 9 PM–12 AM, night).\n- **Raga Tilak_Kamod** – Vadi: Pa, Samvadi: Ga (performed 8–11 PM, night).\n\n**Morning performances (6–9 AM)**\n- **Raga Bairagi** – Vadi: Ma, Samvadi: Sa (performed 6–8 AM).\n- **Raga Nat_Bhairav** – Vadi: Ma, Samvadi: Sa (performed 7–9 AM).\n- **Raga Ahir_Bhairav** – Vadi: Ma, Samvadi: Sa (performed 6–8 AM).\n\nThus, afternoon ragas feature Vadi notes of Re or Ma, evening/night ragas use Pa as Vadi, and morning ragas consistently have Ma as the Vadi with Sa as the Samvadi.",
+      "response": "**Afternoon (1 – 5 PM)**  \n- **Raga Bhimpalasi** – Vadi = Ma; Samvadi = Sa; Performance time = Afternoon (3–5 PM)【Raga Bhimpalasi】  \n- **Raga Multani** – Vadi = Ma; Samvadi = Sa; Performance time = Afternoon (1–4 PM)【Raga Multani】\n\n**Evening**  \n- The provided report does not contain any ragas listed for the evening.\n\n**Morning (6 – 11 AM)**  \n- **Raga Todi** – Vadi = dha; Samvadi = ga; Performance time = Morning (8–11 AM)【Raga Todi】  \n- **Raga Bhairavi** – Vadi = Ma; Samvadi = Sa; Performance time = Morning (6–8 AM)【Raga Bhairavi】  \n- **Raga Jaunpuri** – Vadi = dha; Samvadi = ga; Performance time = Morning (7–10 AM)【Raga Jaunpuri】  \n- **Raga Bilawal** – Vadi = Ga; Samvadi = Dha; Performance time = Morning (7–10 AM)【Raga Bilawal】",
+      "retrieved_contexts": [
+        "Raga Bhimpalasi: Allowed Swaras=Sa, Re, ga, Ma, Pa, Dha, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=re, Ga, Ma', dha, Ni; Pakad phrases=Ma -> Pa -> Dha -> ni -> Dha; ga -> Re -> Sa; Time=Afternoon (3–5 PM); Rasa=Shringar (Love).",
+        "Raga Todi: Allowed Swaras=Sa, re, ga, Ma', Pa, dha; Vadi=dha; Samvadi=ga; Forbidden (Varjya) Swaras=Re, Ga, Ma, Dha, Ni; Pakad phrases=dha -> Pa -> Ma' -> Ma; ga -> re -> Sa; Time=Morning (8–11 AM); Rasa=Karuna (Compassion).",
+        "Raga Bhairavi: Allowed Swaras=Sa, re, ga, Ma, Pa, dha, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=Re, Ga, Ma', Dha, Ni; Pakad phrases=Sa -> ni -> dha -> Pa; ga -> re -> Sa; Time=Morning (6–8 AM); Rasa=Karuna (Compassion).",
+        "Raga Jaunpuri: Allowed Swaras=Sa, Re, ga, Ma, Pa, dha, ni; Vadi=dha; Samvadi=ga; Forbidden (Varjya) Swaras=re, Ga, Ma', Dha, Ni; Pakad phrases=Pa -> dha -> ni -> Pa; Ma -> ga -> Re -> Sa; Time=Morning (7–10 AM); Rasa=Karuna (Compassion).",
+        "Raga Bilawal: Allowed Swaras=Sa, Re, Ga, Ma, Pa, Dha, Ni; Vadi=Ga; Samvadi=Dha; Forbidden (Varjya) Swaras=re, ga, Ma', dha, ni; Pakad phrases=Pa -> Dha -> Ni -> Sa; Ga -> Ma -> Ga -> Re -> Sa; Time=Morning (7–10 AM); Rasa=Happiness.",
+        "Raga Multani: Allowed Swaras=Sa, re, ga, Ma', Pa, dha, Ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=Re, Ga, Ma, Dha, ni; Pakad phrases=Pa -> dha -> Ma' -> Pa; ga -> re -> Sa; Time=Afternoon (1–4 PM); Rasa=Sorrow/Melancholy."
+      ],
+      "retrieval": {
+        "hit_at_6": 1.0,
+        "mrr": 0.3333333333333333
+      },
+      "metrics": {
+        "mode": "hybrid",
+        "retrieval_ms": 380.29,
+        "ttft_ms": 12083.21,
+        "total_llm_ms": 12426.57,
+        "total_ms": 12815.51,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "num_chunks": 6
+      },
+      "ragas": {
+        "context_precision": null,
+        "context_recall": null,
+        "faithfulness": null,
+        "answer_relevancy": null
+      }
+    },
+    {
+      "index": 8,
+      "synthesizer_name": "multi_hop_abstract_query_synthesizer",
+      "user_input": "Which raga has Dha as vadi and also appears as most frequent note in neural feature extraction?",
+      "reference": "The neural analysis report lists Dha as the most frequent swara (31%) and also identifies Dha as the vadi note. Among the Hindustani classical ragas described, only Raga Marwa lists Dha as its vadi (dominant) note. Therefore the raga that aligns with the neural feature extraction’s most frequent note is Raga Marwa, which is performed during the Sunset (5–7 PM) Prahar.",
+      "response": "The provided report does not contain this information.",
+      "retrieved_contexts": [
+        "Raga Marwa: Allowed Swaras=Sa, re, Ga, Ma', Dha, Ni; Vadi=Dha; Samvadi=Ga; Forbidden (Varjya) Swaras=Re, ga, Ma, Pa, dha, ni; Pakad phrases=Ni -> Dha -> Ma' -> Ga; Ga -> Ma' -> Dha -> Ni; Time=Sunset (5–7 PM); Rasa=Gambhir (Gravity).",
+        "Raga Bibhas: Allowed Swaras=Sa, re, Ga, Pa, dha; Vadi=dha; Samvadi=Ga; Forbidden (Varjya) Swaras=Re, ga, Ma, Ma', Dha, ni, Ni; Pakad phrases=re -> Ga -> Pa -> dha; dha -> Pa -> Ga -> re -> Sa; Time=Dawn (4–6 AM); Rasa=Karuna (Compassion).",
+        "Raga Jaunpuri: Allowed Swaras=Sa, Re, ga, Ma, Pa, dha, ni; Vadi=dha; Samvadi=ga; Forbidden (Varjya) Swaras=re, Ga, Ma', Dha, Ni; Pakad phrases=Pa -> dha -> ni -> Pa; Ma -> ga -> Re -> Sa; Time=Morning (7–10 AM); Rasa=Karuna (Compassion).",
+        "Raga Todi: Allowed Swaras=Sa, re, ga, Ma', Pa, dha; Vadi=dha; Samvadi=ga; Forbidden (Varjya) Swaras=Re, Ga, Ma, Dha, Ni; Pakad phrases=dha -> Pa -> Ma' -> Ma; ga -> re -> Sa; Time=Morning (8–11 AM); Rasa=Karuna (Compassion).",
+        "Raga Kafi: Allowed Swaras=Sa, Re, ga, Ma, Pa, Dha, ni; Vadi=Ma; Samvadi=Re; Forbidden (Varjya) Swaras=re, Ga, Ma', dha, Ni; Pakad phrases=Ma -> ga -> Re -> Sa; Dha -> ni -> Dha -> Pa; Time=Night (9–12 PM); Rasa=Shringar (Love).",
+        "Raga Bhairav: Allowed Swaras=Sa, re, Ga, Ma, Pa, dha, Ni; Vadi=dha; Samvadi=re; Forbidden (Varjya) Swaras=Re, ga, Ma', Dha, ni; Pakad phrases=Ga -> Ma -> dha; dha -> Pa -> Ma -> Ga -> re -> Sa; Time=Dawn (5–7 AM); Rasa=Shanta (Peace)."
+      ],
+      "retrieval": {
+        "hit_at_6": 1.0,
+        "mrr": 1.0
+      },
+      "metrics": {
+        "mode": "hybrid",
+        "retrieval_ms": 313.37,
+        "ttft_ms": 9572.53,
+        "total_llm_ms": 9582.78,
+        "total_ms": 9905.41,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "num_chunks": 6
+      },
+      "ragas": {
+        "context_precision": null,
+        "context_recall": null,
+        "faithfulness": null,
+        "answer_relevancy": null
+      }
+    },
+    {
+      "index": 9,
+      "synthesizer_name": "multi_hop_abstract_query_synthesizer",
+      "user_input": "How does the mood and emotional profiling from the neural analysis of the Yaman vocal file (showing calm, energy and focus scores) compare to the emotional evoktion and note structure of Raga Chandrakauns, and which of the emotions Shringar, Bhakti, or Veera are most alignd with its vadi/samvadi and performance time?",
+      "reference": "The neural analysis report for the Yaman vocal recording ( <1-hop> ) classifies the piece as a DAY RAGA but notes a Neural Mood Context of Night, with a Calm Score of 8.5/10, Energy Score of 7.5/10, Focus Score of 6.2/10, a high temporal density of 116.2 BPM, minimal pitch variation at 123 Hz, and a stable, non‑intrusive sonic environment. Raga Chandrakauns ( <2-hop> ) is prescribed for Night performance (10 PM–1 AM) and is described as evoking Shanta (peace). Its allowed swaras are Sa, ga, Ma, dha, Ni; the vadi (dominant) note is Ma and the samvadi (sub‑dominant) is Sa, with a set of forbidden (varjya) swaras that exclude re, Re, Ga, Ma', Pa, Dha, ni. The characteristic pakad phrases (Sa → ga → Ma → dha; Ma → dha → Ni → dha) reinforce a calm, meditative atmosphere. The emotions Shringar, Bhakti, and Veera are explicitly linked to other ragas in the third segment ( <3-hop> ): Shringar to Raga Yaman, Bhakti to Raga Kedar, and Veera to Raga Malkauns. Since Chandrakauns is associated with Shanta rather than those three emotions, none of Shringar, Bhakti, or Veera align directly with its vadi/samvadi or intended mood. Instead, its note structure and night‑time setting correspond best with the calm, peaceful profile reflected in the Yaman neural analysis, making peace (Shanta) the most appropriate emotional fit for Chandrakauns.",
+      "response": "The provided report does not contain this information.",
+      "retrieved_contexts": [
+        "Raga Yaman: Allowed Swaras=Sa, Re, Ga, Ma', Pa, Dha, Ni; Vadi=Ga; Samvadi=Ni; Forbidden (Varjya) Swaras=re, ga, Ma, dha, ni; Pakad phrases=Ni -> Re -> Ga; Ga -> Ma' -> Pa; Pa -> Ma' -> Ga -> Re -> Sa; Time=Evening (6–9 PM); Rasa=Shringar (Love).",
+        "Raga Malkauns: Allowed Swaras=Sa, ga, Ma, dha, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=re, Re, Ga, Ma', Pa, Dha, Ni; Pakad phrases=Sa -> ga -> Ma -> ga -> Sa; dha -> ni -> dha -> Ma; Time=Midnight (12–2 AM); Rasa=Veera (Courage).",
+        "Raga Kafi: Allowed Swaras=Sa, Re, ga, Ma, Pa, Dha, ni; Vadi=Ma; Samvadi=Re; Forbidden (Varjya) Swaras=re, Ga, Ma', dha, Ni; Pakad phrases=Ma -> ga -> Re -> Sa; Dha -> ni -> Dha -> Pa; Time=Night (9–12 PM); Rasa=Shringar (Love).",
+        "Raga Bageshri: Allowed Swaras=Sa, Re, ga, Ma, Pa, Dha, ni; Vadi=ga; Samvadi=ni; Forbidden (Varjya) Swaras=re, Ga, Ma', dha, Ni; Pakad phrases=ni -> Dha -> Ma -> ga; Ma -> ga -> Re -> Sa; Time=Night (9 PM–12 AM); Rasa=Shringar (Love).",
+        "Raga Bhimpalasi: Allowed Swaras=Sa, Re, ga, Ma, Pa, Dha, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=re, Ga, Ma', dha, Ni; Pakad phrases=Ma -> Pa -> Dha -> ni -> Dha; ga -> Re -> Sa; Time=Afternoon (3–5 PM); Rasa=Shringar (Love).",
+        "Raga Chandrakauns: Allowed Swaras=Sa, ga, Ma, dha, Ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=re, Re, Ga, Ma', Pa, Dha, ni; Pakad phrases=Sa -> ga -> Ma -> dha; Ma -> dha -> Ni -> dha; Time=Night (10 PM–1 AM); Rasa=Shanta (Peace)."
+      ],
+      "retrieval": {
+        "hit_at_6": 1.0,
+        "mrr": 1.0
+      },
+      "metrics": {
+        "mode": "hybrid",
+        "retrieval_ms": 382.51,
+        "ttft_ms": 6249.08,
+        "total_llm_ms": 6258.99,
+        "total_ms": 6656.47,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "num_chunks": 6
+      },
+      "ragas": {
+        "context_precision": null,
+        "context_recall": null,
+        "faithfulness": null,
+        "answer_relevancy": null
+      }
+    },
+    {
+      "index": 10,
+      "synthesizer_name": "multi_hop_abstract_query_synthesizer",
+      "user_input": "Which ragas are assigned to night performance, what are their specific time ranges (including the sub‑ranges 7–10 PM and 10 PM–1 AM), and what emotive quality and dominant (Vadi) note does each have?",
+      "reference": "The night‑performance ragas listed in the provided context are:\n\n1. **Raga Maru_Bihag** – performed during Night (9–11 PM); evokes Shringar (Love); Vadi (dominant note) is Pa.\n2. **Raga Bihag** – performed during Night (9 PM–12 AM); evokes Shringar (Love); Vadi is Pa.\n3. **Raga Tilak_Kamod** – performed during Night (8–11 PM); evokes Shringar (Love); Vadi is Pa.\n4. **Raga Chandrakauns** – performed during Night (10 PM–1 AM); evokes Shanta (Peace); Vadi is Ma.\n5. **Raga Shuddh_Kalyan** – performed during Night (7–10 PM); evokes Shanta (Peace); Vadi is Ga.\n\nThese ragas cover the night time windows of 7–10 PM (Shuddh_Kalyan) and 10 PM–1 AM (Chandrakauns), as well as broader night periods overlapping those ranges.",
+      "response": "**Ragas designated for night performance**\n\n| Raga | Night time range (as given) | Emotive quality (Rasa) | Dominant (Vadi) note |\n|------|-----------------------------|------------------------|----------------------|\n| Chandrakauns | Night (10 PM–1 AM) | Shanta (Peace) | Ma |\n| Shuddh_Kalyan | Night (7–10 PM) | Shanta (Peace) | Ga |\n| Des | Night (9 PM–12 AM) | Romance | Re |\n\n*These details are taken directly from the provided report.*",
+      "retrieved_contexts": [
+        "Raga Chandrakauns: Allowed Swaras=Sa, ga, Ma, dha, Ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=re, Re, Ga, Ma', Pa, Dha, ni; Pakad phrases=Sa -> ga -> Ma -> dha; Ma -> dha -> Ni -> dha; Time=Night (10 PM–1 AM); Rasa=Shanta (Peace).",
+        "Raga Shuddh_Kalyan: Allowed Swaras=Sa, Re, Ga, Pa, Dha, Ni; Vadi=Ga; Samvadi=Ni; Forbidden (Varjya) Swaras=re, ga, Ma, Ma', dha, ni; Pakad phrases=Ga -> Re -> Sa; Pa -> Ni -> Pa -> Ga; Time=Night (7–10 PM); Rasa=Shanta (Peace).",
+        "Raga Bilawal: Allowed Swaras=Sa, Re, Ga, Ma, Pa, Dha, Ni; Vadi=Ga; Samvadi=Dha; Forbidden (Varjya) Swaras=re, ga, Ma', dha, ni; Pakad phrases=Pa -> Dha -> Ni -> Sa; Ga -> Ma -> Ga -> Re -> Sa; Time=Morning (7–10 AM); Rasa=Happiness.",
+        "Raga Jaunpuri: Allowed Swaras=Sa, Re, ga, Ma, Pa, dha, ni; Vadi=dha; Samvadi=ga; Forbidden (Varjya) Swaras=re, Ga, Ma', Dha, Ni; Pakad phrases=Pa -> dha -> ni -> Pa; Ma -> ga -> Re -> Sa; Time=Morning (7–10 AM); Rasa=Karuna (Compassion).",
+        "Raga Des: Allowed Swaras=Sa, Re, Ma, Pa, Dha, ni, Ni; Vadi=Re; Samvadi=Pa; Forbidden (Varjya) Swaras=re, ga, Ga, Ma', dha; Pakad phrases=Re -> Ma -> Pa -> Dha -> ni -> Pa; Ma -> Ga -> Re -> Sa; Time=Night (9 PM–12 AM); Rasa=Romance.",
+        "Raga Puriya: Allowed Swaras=Sa, re, Ga, Ma', Pa, Ni; Vadi=Ga; Samvadi=Sa; Forbidden (Varjya) Swaras=Re, ga, Ma, dha, Dha, ni; Pakad phrases=Ga -> Ma' -> Pa -> Ni; Ni -> Pa -> Ma' -> Ga -> re; Time=Sunset (5–7 PM); Rasa=Gambhir (Gravity)."
+      ],
+      "retrieval": {
+        "hit_at_6": 1.0,
+        "mrr": 1.0
+      },
+      "metrics": {
+        "mode": "hybrid",
+        "retrieval_ms": 345.3,
+        "ttft_ms": 8601.8,
+        "total_llm_ms": 8758.48,
+        "total_ms": 9112.05,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "num_chunks": 6
+      },
+      "ragas": {
+        "context_precision": null,
+        "context_recall": null,
+        "faithfulness": null,
+        "answer_relevancy": null
+      }
+    },
+    {
+      "index": 11,
+      "synthesizer_name": "multi_hop_specific_query_synthesizer",
+      "user_input": "What Hindustani classical ragas performed during the sunset (5–7 PM) and night (9–11 PM) periods are associated with the Bhakti (devotion) mood, and for each raga, what are its allowed swaras, dominant (vadi) and sub‑dominant (samvadi) notes, forbidden (varjya) swaras, and characteristic pakad phrases?",
+      "reference": "The two Hindustani classical ragas in the provided context that evoke Bhakti are:\n\n1. **Raga Shree** (Sunset Prahar, 5–7 PM)\n   - **Mood**: Bhakti (Devotion)\n   - **Allowed Swaras**: Sa, re, Ma, Ma', Pa, Ni\n   - **Vadi (dominant note)**: re\n   - **Samvadi (sub‑dominant note)**: Ma\n   - **Forbidden (Varjya) Swaras**: Re, ga, Ga, dha, Dha, ni\n   - **Characteristic Pakad phrases**: \"re -> Ma -> Ma' -> Ma\" and \"Pa -> Ni -> Pa -> Ma\"\n\n2. **Raga Kedar** (Night Prahar, 9–11 PM)\n   - **Mood**: Bhakti (Devotion)\n   - **Allowed Swaras**: Sa, Re, Ma, Ma', Pa, Dha\n   - **Vadi (dominant note)**: Ma\n   - **Samvadi (sub‑dominant note)**: Dha\n   - **Forbidden (Varjya) Swaras**: re, ga, Ga, dha, ni, Ni\n   - **Characteristic Pakad phrases**: \"Ma -> Pa -> Ma' -> Ma\", \"Sa -> Ma\", and \"Pa -> Dha -> Pa -> Ma\"\n\nThese details combine information from the afternoon‑sunset segment (<1‑hop>) and the evening‑night segment (<2‑hop>) to answer the query.",
+      "response": "**Sunset (5 – 7 PM) – Bhakti mood**\n\n| Raga | Time (as given) | Rasa | Allowed Swaras | Vadi (dominant) | Samvadi (sub‑dominant) | Forbidden (Varjya) Swaras | Pakad phrases (characteristic movements) |\n|------|----------------|------|----------------|-----------------|-----------------------|----------------------------|-------------------------------------------|\n| **Shree** | Sunset (5–7 PM) | Bhakti (Devotion) | Sa, **re**, Ma, Ma', Pa, **Ni** | **re** | **Ma** | Re, ga, Ga, dha, Dha, ni | 1. re → Ma → Ma' → Ma  <br>2. Pa → Ni → Pa → Ma |\n\n**Night (9 – 11 PM) – Bhakti mood**\n\n| Raga | Time (as given) | Rasa | Allowed Swaras | Vadi (dominant) | Samvadi (sub‑dominant) | Forbidden (Varjya) Swaras | Pakad phrases (characteristic movements) |\n|------|----------------|------|----------------|-----------------|-----------------------|----------------------------|-------------------------------------------|\n| **Kedar** | Night (9–11 PM) | Bhakti (Devotion) | Sa, **Re**, Ma, Ma', Pa, **Dha** | **Ma** | **Dha** | re, ga, Ga, dha, ni, Ni | 1. Ma → Pa → Ma' → Ma  <br>2. Sa → Ma  <br>3. Pa → Dha → Pa → Ma |\n\n*All information is taken directly from the provided report; no external data has been added.*",
+      "retrieved_contexts": [
+        "Raga Kedar: Allowed Swaras=Sa, Re, Ma, Ma', Pa, Dha; Vadi=Ma; Samvadi=Dha; Forbidden (Varjya) Swaras=re, ga, Ga, dha, ni, Ni; Pakad phrases=Ma -> Pa -> Ma' -> Ma; Sa -> Ma; Pa -> Dha -> Pa -> Ma; Time=Night (9–11 PM); Rasa=Bhakti (Devotion).",
+        "Raga Khamaj: Allowed Swaras=Sa, Re, Ga, Ma, Pa, Dha, ni; Vadi=Ma; Samvadi=Re; Forbidden (Varjya) Swaras=re, ga, Ma', dha, Ni; Pakad phrases=Ma -> Pa -> Dha -> ni -> Pa; Ga -> Ma -> Ga -> Re -> Sa; Time=Night (8–11 PM); Rasa=Shringar (Love).",
+        "Raga Bhairav: Allowed Swaras=Sa, re, Ga, Ma, Pa, dha, Ni; Vadi=dha; Samvadi=re; Forbidden (Varjya) Swaras=Re, ga, Ma', Dha, ni; Pakad phrases=Ga -> Ma -> dha; dha -> Pa -> Ma -> Ga -> re -> Sa; Time=Dawn (5–7 AM); Rasa=Shanta (Peace).",
+        "Raga Kafi: Allowed Swaras=Sa, Re, ga, Ma, Pa, Dha, ni; Vadi=Ma; Samvadi=Re; Forbidden (Varjya) Swaras=re, Ga, Ma', dha, Ni; Pakad phrases=Ma -> ga -> Re -> Sa; Dha -> ni -> Dha -> Pa; Time=Night (9–12 PM); Rasa=Shringar (Love).",
+        "Raga Bibhas: Allowed Swaras=Sa, re, Ga, Pa, dha; Vadi=dha; Samvadi=Ga; Forbidden (Varjya) Swaras=Re, ga, Ma, Ma', Dha, ni, Ni; Pakad phrases=re -> Ga -> Pa -> dha; dha -> Pa -> Ga -> re -> Sa; Time=Dawn (4–6 AM); Rasa=Karuna (Compassion).",
+        "Raga Shree: Allowed Swaras=Sa, re, Ma, Ma', Pa, Ni; Vadi=re; Samvadi=Ma; Forbidden (Varjya) Swaras=Re, ga, Ga, dha, Dha, ni; Pakad phrases=re -> Ma -> Ma' -> Ma; Pa -> Ni -> Pa -> Ma; Time=Sunset (5–7 PM); Rasa=Bhakti (Devotion)."
+      ],
+      "retrieval": {
+        "hit_at_6": 1.0,
+        "mrr": 1.0
+      },
+      "metrics": {
+        "mode": "hybrid",
+        "retrieval_ms": 439.11,
+        "ttft_ms": 8874.51,
+        "total_llm_ms": 9289.27,
+        "total_ms": 9736.72,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "num_chunks": 6
+      },
+      "ragas": {
+        "context_precision": null,
+        "context_recall": null,
+        "faithfulness": null,
+        "answer_relevancy": null
+      }
+    },
+    {
+      "index": 12,
+      "synthesizer_name": "multi_hop_specific_query_synthesizer",
+      "user_input": "Evening ragas with the same samvadi note – which ragas share a sub‑dominant note and what emotions do they each evoke?",
+      "reference": "From the provided information, the evening ragas are Raga Gorakh_Kalyan (performed 7–9 PM, evokes Shringar (Love), Samvadi Re), Raga Hansadhwani (performed 6–9 PM, evokes Energy (Virility), Samvadi Ga), and Raga Durga (performed 6–9 PM, evokes Shanta (Peace), Samvadi Re). The ragas that share the same sub‑dominant (samvadi) note are Raga Gorakh_Kalyan and Raga Durga, both having Samvadi Re. Gorakh_Kalyan conveys the emotion of love (Shringar), while Durga conveys peace (Shanta).",
+      "response": "**Evening ragas that share the same samvadi (sub‑dominant) note**\n\n| Raga (Evening) | Samvadi (sub‑dominant) | Rasa (evoked emotion) |\n|----------------|-----------------------|-----------------------|\n| **Raga Durga** – “Time=Evening (6–9 PM); **Samvadi=Re**; **Rasa=Shanta (Peace)**” | Re | Shanta – peace |\n| **Raga Gorakh Kalyan** – “Time=Evening (7–9 PM); **Samvadi=Re**; **Rasa=Shringar (Love)**” | Re | Shringar – love |\n\nThese two evening ragas both have **Re** as their samvadi (the sub‑dominant note), but they evoke different emotions: Durga conveys **peace (Shanta)**, while Gorakh Kalyan conveys **love (Shringar)**.",
+      "retrieved_contexts": [
+        "Raga Todi: Allowed Swaras=Sa, re, ga, Ma', Pa, dha; Vadi=dha; Samvadi=ga; Forbidden (Varjya) Swaras=Re, Ga, Ma, Dha, Ni; Pakad phrases=dha -> Pa -> Ma' -> Ma; ga -> re -> Sa; Time=Morning (8–11 AM); Rasa=Karuna (Compassion).",
+        "Raga Des: Allowed Swaras=Sa, Re, Ma, Pa, Dha, ni, Ni; Vadi=Re; Samvadi=Pa; Forbidden (Varjya) Swaras=re, ga, Ga, Ma', dha; Pakad phrases=Re -> Ma -> Pa -> Dha -> ni -> Pa; Ma -> Ga -> Re -> Sa; Time=Night (9 PM–12 AM); Rasa=Romance.",
+        "Raga Durga: Allowed Swaras=Sa, Re, Ma, Pa, Dha; Vadi=Ma; Samvadi=Re; Forbidden (Varjya) Swaras=re, ga, Ga, Ma', dha, ni, Ni; Pakad phrases=Ma -> Pa -> Dha -> Pa; Re -> Ma -> Re -> Sa; Time=Evening (6–9 PM); Rasa=Shanta (Peace).",
+        "Raga Yaman: Allowed Swaras=Sa, Re, Ga, Ma', Pa, Dha, Ni; Vadi=Ga; Samvadi=Ni; Forbidden (Varjya) Swaras=re, ga, Ma, dha, ni; Pakad phrases=Ni -> Re -> Ga; Ga -> Ma' -> Pa; Pa -> Ma' -> Ga -> Re -> Sa; Time=Evening (6–9 PM); Rasa=Shringar (Love).",
+        "Raga Hansadhwani: Allowed Swaras=Sa, Re, Ga, Pa, Ni; Vadi=Pa; Samvadi=Ga; Forbidden (Varjya) Swaras=re, ga, Ma, Ma', dha, Dha, ni; Pakad phrases=Ga -> Pa -> Ni -> Pa; Re -> Ga -> Pa; Time=Evening (6–9 PM); Rasa=Energy (Virility).",
+        "Raga Gorakh_Kalyan: Allowed Swaras=Sa, Re, Ga, Ma, Ma', Dha, Ni; Vadi=Dha; Samvadi=Re; Forbidden (Varjya) Swaras=re, ga, Pa, dha, ni; Pakad phrases=Ma -> Ma' -> Dha -> Ni; Dha -> Ma' -> Ma -> Ga -> Re -> Sa; Time=Evening (7–9 PM); Rasa=Shringar (Love)."
+      ],
+      "retrieval": {
+        "hit_at_6": 1.0,
+        "mrr": 0.3333333333333333
+      },
+      "metrics": {
+        "mode": "hybrid",
+        "retrieval_ms": 331.14,
+        "ttft_ms": 8941.54,
+        "total_llm_ms": 9173.65,
+        "total_ms": 9512.9,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "num_chunks": 6
+      },
+      "ragas": {
+        "context_precision": null,
+        "context_recall": null,
+        "faithfulness": null,
+        "answer_relevancy": null
+      }
+    },
+    {
+      "index": 13,
+      "synthesizer_name": "multi_hop_specific_query_synthesizer",
+      "user_input": "what ragas give Veera feeling in morning and night and what their vadi notes are",
+      "reference": "In the morning the raga Nat_Bhairav is listed as evoking Veera and its vadi (dominant) note is Ma. In the night the raga Malkauns is listed as evoking Veera and its vadi (dominant) note is also Ma.",
+      "response": "**Ragas that evoke the Veera (Courage) rasa**\n\n| Raga | Time of performance | Vadi (principal) note |\n|------|---------------------|-----------------------|\n| **Nat Bhairav** | Morning (7 – 9 AM) – as stated in the report “Time=Morning (7–9 AM); Rasa=Veera (Courage)” | **Ma** – the report lists “Vadi=Ma” |\n| **Malkauns** | Night (midnight, 12 – 2 AM) – as stated in the report “Time=Midnight (12–2 AM); Rasa=Veera (Courage)” | **Ma** – the report lists “Vadi=Ma” |\n\nThese are the only ragas in the provided report that have **Rasa=Veera** and are specified for either **morning** or **night**.",
+      "retrieved_contexts": [
+        "Raga Malkauns: Allowed Swaras=Sa, ga, Ma, dha, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=re, Re, Ga, Ma', Pa, Dha, Ni; Pakad phrases=Sa -> ga -> Ma -> ga -> Sa; dha -> ni -> dha -> Ma; Time=Midnight (12–2 AM); Rasa=Veera (Courage).",
+        "Raga Nat_Bhairav: Allowed Swaras=Sa, Re, Ga, Ma, Pa, dha, Ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=re, ga, Ma', Dha, ni; Pakad phrases=Ga -> Ma -> Pa -> dha; dha -> Pa -> Ma -> Ga -> Re -> Sa; Time=Morning (7–9 AM); Rasa=Veera (Courage).",
+        "Raga Bairagi: Allowed Swaras=Sa, re, Ma, Pa, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=Re, ga, Ga, Ma', dha, Dha, Ni; Pakad phrases=Sa -> re -> Ma -> Pa; Ma -> Pa -> ni -> Pa; Time=Morning (6–8 AM); Rasa=Shanta (Peace).",
+        "Raga Jaunpuri: Allowed Swaras=Sa, Re, ga, Ma, Pa, dha, ni; Vadi=dha; Samvadi=ga; Forbidden (Varjya) Swaras=re, Ga, Ma', Dha, Ni; Pakad phrases=Pa -> dha -> ni -> Pa; Ma -> ga -> Re -> Sa; Time=Morning (7–10 AM); Rasa=Karuna (Compassion).",
+        "Raga Bhairavi: Allowed Swaras=Sa, re, ga, Ma, Pa, dha, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=Re, Ga, Ma', Dha, Ni; Pakad phrases=Sa -> ni -> dha -> Pa; ga -> re -> Sa; Time=Morning (6–8 AM); Rasa=Karuna (Compassion).",
+        "Raga Ahir_Bhairav: Allowed Swaras=Sa, re, Ga, Ma, Pa, Dha, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=Re, ga, Ma', dha, Ni; Pakad phrases=re -> Ga -> Ma -> Pa; Dha -> ni -> Dha -> Pa -> Ma; Time=Morning (6–8 AM); Rasa=Karuna (Compassion)."
+      ],
+      "retrieval": {
+        "hit_at_6": 1.0,
+        "mrr": 1.0
+      },
+      "metrics": {
+        "mode": "hybrid",
+        "retrieval_ms": 309.22,
+        "ttft_ms": 9763.09,
+        "total_llm_ms": 9993.62,
+        "total_ms": 10313.18,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "num_chunks": 6
+      },
+      "ragas": {
+        "context_precision": null,
+        "context_recall": null,
+        "faithfulness": null,
+        "answer_relevancy": null
+      }
+    },
+    {
+      "index": 14,
+      "synthesizer_name": "multi_hop_specific_query_synthesizer",
+      "user_input": "Considering that Raga Marwa is listed under the Sunset (5–7 PM) prahar and Raga Maru_Bihag is listed under the Night (9–11 PM) prahar, can you detail how their respective performace times, evokes, dominent (vadi) and subdominant (samvadi) notes, as well as their allowed and forbidden swaras differ, and what implications these differences might have for a studnet choosing a piece to teach in a late‑evening recital?",
+      "reference": "Raga Marwa is performed during the Sunset prahar (5–7 PM) and is said to evoke Gambhir (Gravity). Its allowed swaras are Sa, re, Ga, Ma', Dha, and Ni. The dominent (vadi) note is Dha and the sub‑dominant (samvadi) note is Ga. The forbidden (varjya) swaras are Re, ga, Ma, Pa, dha, and ni.\\n\\nRaga Maru_Bihag, on the other hand, is performed during the Night prahar (9–11 PM) and evokes Shringar (Love). Its allowed swaras are Sa, Ga, Ma, Ma', Pa, and Ni. The dominent (vadi) note is Pa and the sub‑dominant (samvadi) note is Ga. The forbidden (varjya) swaras are re, Re, ga, dha, Dha, and ni.\\n\\nThe differences are therefore:\\n- **Performance time**: Marwa is suited to the early evening sunset window, while Maru_Bihag belongs to the later night slot.\\n- **Emotional evocation**: Marwa conveys a serious, gravity‑laden mood (Gambhir), whereas Maru_Bihag conveys a romantic, loving mood (Shringar).\\n- **Dominant (vadi) note**: Marwa’s vadi is Dha, giving it a deeper, more weighty tonal centre; Maru_Bihag’s vadi is Pa, which tends to sound brighter and more uplifting.\\n- **Sub‑dominant (samvadi) note**: Both ragas share Ga as the samvadi, providing a common point of melodic resolution.\\n- **Allowed swaras**: Marwa includes re, Ga, Ma', Dha, and Ni alongside Sa, while Maru_Bihag includes Ga, Ma, Ma', Pa, and Ni with Sa, but excludes the komal (flat) variants that Marwa uses (re, dha).\\n- **Forbidden swaras**: Marwa forbids Re, ga, Ma, Pa, dha, ni; Maru_Bihag forbids the lower variants re, Re, ga, dha, Dha, ni.\\n\\nFor a studnet planning a late‑evening recital, these distinctions suggest that Marwa would be more appropriate for a program that ends around sunset, emphasizing a solemn, contemplative atmosphere, whereas Maru_Bihag would be better suited for a later night slot, offering a lighter, more romantic character that aligns with the mood of a night‑time performance.",
+      "response": "**Performance‑time (Prahar)**  \n- **Raga Marwa** – listed for the **Sunset (5 – 7 PM)** prahar.  \n- **Raga Maru_Bihag** – listed for the **Night (9 – 11 PM)** prahar.  \n\n**Emotional flavour (Rasa)**  \n- Marwa: **Gambhir** (gravity, seriousness).  \n- Maru_Bihag: **Shringar** (love, romance).  \n\n**Dominant (Vadi) and Sub‑dominant (Samvadi) notes**  \n\n| Raga | Vadi (dominant) | Samvadi (sub‑dominant) |\n|------|----------------|------------------------|\n| Marwa | **Dha** | **Ga** |\n| Maru_Bihag | **Pa** | **Ga** |\n\nBoth ragas share **Ga** as the samvadi, but their vadi notes are different – Marwa centres on the lower **Dha**, whereas Maru_Bihag centres on the higher **Pa**.\n\n**Allowed (Swaras) vs. Forbidden (Varjya) swaras**  \n\n- **Raga Marwa**  \n  - **Allowed:** Sa, **re**, Ga, **Ma'**, Dha, Ni  \n  - **Forbidden:** Re, **ga**, Ma, Pa, **dha**, **ni**  \n\n- **Raga Maru_Bihag**  \n  - **Allowed:** Sa, Ga, Ma, **Ma'**, Pa, Ni  \n  - **Forbidden:** re, Re, **ga**, **dha**, Dha, **ni**  \n\n(Notice the case‑sensitivity: lower‑case letters denote komal (flat) swaras, upper‑case denote shuddha (natural) swaras; **Ma'** is the tivra (sharp) madhyam.)\n\n**Implications for a student choosing a late‑evening recital piece**\n\n1. **Time‑appropriateness** – A recital that begins after 9 PM falls within the **Night (9 – 11 PM)** window, making **Raga Maru_Bihag** the more *theoretically* suitable choice. If the concert is scheduled earlier (around 6 PM), **Raga Marwa** aligns with the prescribed Sunset prahar.\n\n2. **Mood & audience expectation** –  \n   - **Marwa’s Gambhir rasa** will convey a solemn, introspective atmosphere, appropriate for a contemplative early‑evening segment.  \n   - **Maru_Bihag’s Shringar rasa** brings a lighter, romantic feel, which often works well when the audience is more relaxed later in the night.\n\n3. **Melodic resources** –  \n   - **Marwa** lacks **Pa** (forbidden) and the shudd",
+      "retrieved_contexts": [
+        "Raga Marwa: Allowed Swaras=Sa, re, Ga, Ma', Dha, Ni; Vadi=Dha; Samvadi=Ga; Forbidden (Varjya) Swaras=Re, ga, Ma, Pa, dha, ni; Pakad phrases=Ni -> Dha -> Ma' -> Ga; Ga -> Ma' -> Dha -> Ni; Time=Sunset (5–7 PM); Rasa=Gambhir (Gravity).",
+        "Raga Maru_Bihag: Allowed Swaras=Sa, Ga, Ma, Ma', Pa, Ni; Vadi=Pa; Samvadi=Ga; Forbidden (Varjya) Swaras=re, Re, ga, dha, Dha, ni; Pakad phrases=Ga -> Ma' -> Pa -> Ni; Pa -> Ma' -> Ma -> Ga; Time=Night (9–11 PM); Rasa=Shringar (Love).",
+        "Raga Bihag: Allowed Swaras=Sa, Ga, Ma, Ma', Pa, Dha, Ni; Vadi=Pa; Samvadi=Ga; Forbidden (Varjya) Swaras=re, Re, ga, dha, ni; Pakad phrases=Ga -> Ma' -> Pa -> Dha; Pa -> Ma' -> Ma -> Ga; Time=Night (9 PM–12 AM); Rasa=Shringar (Love).",
+        "Raga Bahar: Allowed Swaras=Sa, Re, Ma, Pa, Dha, ni, Ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=re, ga, Ga, Ma', dha; Pakad phrases=Ma -> ni -> Dha -> Pa; Ma -> Pa -> Dha -> ni -> Ni -> Sa; Time=Midnight (12–2 AM); Rasa=Joy.",
+        "Raga Bibhas: Allowed Swaras=Sa, re, Ga, Pa, dha; Vadi=dha; Samvadi=Ga; Forbidden (Varjya) Swaras=Re, ga, Ma, Ma', Dha, ni, Ni; Pakad phrases=re -> Ga -> Pa -> dha; dha -> Pa -> Ga -> re -> Sa; Time=Dawn (4–6 AM); Rasa=Karuna (Compassion).",
+        "Raga Puriya: Allowed Swaras=Sa, re, Ga, Ma', Pa, Ni; Vadi=Ga; Samvadi=Sa; Forbidden (Varjya) Swaras=Re, ga, Ma, dha, Dha, ni; Pakad phrases=Ga -> Ma' -> Pa -> Ni; Ni -> Pa -> Ma' -> Ga -> re; Time=Sunset (5–7 PM); Rasa=Gambhir (Gravity)."
+      ],
+      "retrieval": {
+        "hit_at_6": 1.0,
+        "mrr": 1.0
+      },
+      "metrics": {
+        "mode": "hybrid",
+        "retrieval_ms": 450.95,
+        "ttft_ms": 8153.67,
+        "total_llm_ms": 8930.49,
+        "total_ms": 9389.58,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "num_chunks": 6
+      },
+      "ragas": {
+        "context_precision": null,
+        "context_recall": null,
+        "faithfulness": null,
+        "answer_relevancy": null
+      }
+    },
+    {
+      "index": 15,
+      "synthesizer_name": "multi_hop_specific_query_synthesizer",
+      "user_input": "When are Raga Hamsadhwani and Raga Hansadhwani performed and what moods do they evoke?",
+      "reference": "Both Raga Hamsadhwani and Raga Hansadhwani are performed in the Evening, specifically between 6 PM and 9 PM. Raga Hamsadhwani evokes the mood of Shanta (peace), while Raga Hansadhwani evokes Energy (virility).",
+      "response": "- **Raga Hamsadhwani** – performed in the **evening (6 – 9 PM)** and its rasa (mood) is **Shanta (Peace)**【Raga Hamsadhwani: Time=Evening (6–9 PM); Rasa=Shanta (Peace)】.  \n\n- **Raga Hansadhwani** – performed in the **evening (6 – 9 PM)** and its rasa (mood) is **Energy (Virility)**【Raga Hansadhwani: Time=Evening (6–9 PM); Rasa=Energy (Virility)】.",
+      "retrieved_contexts": [
+        "Raga Hansadhwani: Allowed Swaras=Sa, Re, Ga, Pa, Ni; Vadi=Pa; Samvadi=Ga; Forbidden (Varjya) Swaras=re, ga, Ma, Ma', dha, Dha, ni; Pakad phrases=Ga -> Pa -> Ni -> Pa; Re -> Ga -> Pa; Time=Evening (6–9 PM); Rasa=Energy (Virility).",
+        "Raga Hamsadhwani: Allowed Swaras=Sa, Re, Ga, Pa, Ni; Vadi=Pa; Samvadi=Ga; Forbidden (Varjya) Swaras=re, ga, Ma, Ma', dha, Dha, ni; Pakad phrases=Ga -> Pa -> Ni -> Pa; Re -> Ga -> Pa; Time=Evening (6–9 PM); Rasa=Shanta (Peace).",
+        "Raga Bhimpalasi: Allowed Swaras=Sa, Re, ga, Ma, Pa, Dha, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=re, Ga, Ma', dha, Ni; Pakad phrases=Ma -> Pa -> Dha -> ni -> Dha; ga -> Re -> Sa; Time=Afternoon (3–5 PM); Rasa=Shringar (Love).",
+        "Raga Todi: Allowed Swaras=Sa, re, ga, Ma', Pa, dha; Vadi=dha; Samvadi=ga; Forbidden (Varjya) Swaras=Re, Ga, Ma, Dha, Ni; Pakad phrases=dha -> Pa -> Ma' -> Ma; ga -> re -> Sa; Time=Morning (8–11 AM); Rasa=Karuna (Compassion).",
+        "Raga Bilawal: Allowed Swaras=Sa, Re, Ga, Ma, Pa, Dha, Ni; Vadi=Ga; Samvadi=Dha; Forbidden (Varjya) Swaras=re, ga, Ma', dha, ni; Pakad phrases=Pa -> Dha -> Ni -> Sa; Ga -> Ma -> Ga -> Re -> Sa; Time=Morning (7–10 AM); Rasa=Happiness.",
+        "Raga Bhairavi: Allowed Swaras=Sa, re, ga, Ma, Pa, dha, ni; Vadi=Ma; Samvadi=Sa; Forbidden (Varjya) Swaras=Re, Ga, Ma', Dha, Ni; Pakad phrases=Sa -> ni -> dha -> Pa; ga -> re -> Sa; Time=Morning (6–8 AM); Rasa=Karuna (Compassion)."
+      ],
+      "retrieval": {
+        "hit_at_6": 1.0,
+        "mrr": 1.0
+      },
+      "metrics": {
+        "mode": "hybrid",
+        "retrieval_ms": 314.17,
+        "ttft_ms": 11378.82,
+        "total_llm_ms": 11486.52,
+        "total_ms": 11809.2,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "num_chunks": 6
+      },
+      "ragas": {
+        "context_precision": null,
+        "context_recall": null,
+        "faithfulness": null,
+        "answer_relevancy": null
+      }
+    }
+  ]
+}

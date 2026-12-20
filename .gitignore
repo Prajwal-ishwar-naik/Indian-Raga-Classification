@@ -1,0 +1,33 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Caches & Test Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+
+# Node / Frontend Build Artifacts
+node_modules/
+frontend/node_modules/
+dist/
+build/
+frontend/dist/
+
+# Archived Cleanup, Logs & Temp Files
+_archive_cleanup_2026_12_20/
+*.log
+*.tmp
